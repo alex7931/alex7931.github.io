@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="専門は検索エージェントや検索拡張生成（RAG）システムの評価です。最近は、検索結果やAIが生成した回答に特定の集団への偏りがないかを分析したり、システムが示す確信度と実際の正答率のずれを調べたりしています。">
+<title>陶 思捷 — 情報検索の研究</title>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script></head>
+<body id="top"><a class="skip" href="#main">本文へ</a>
+<header><div class="wrap shell">
+<a class="brand" href="#top"><svg aria-hidden="true" width="37" height="33" viewBox="0 0 37 33" fill="none">
+      <g stroke="currentColor" stroke-width="3"><path d="M2 5H35M2 16H35M2 27H35"/></g>
+      <g fill="currentColor" stroke="white" stroke-width="2"><circle cx="25" cy="5" r="5"/><circle cx="12" cy="16" r="5"/><circle cx="20" cy="27" r="5"/></g></svg><span>陶 思捷</span></a><nav><a href="#work">研究</a><a href="#papers">論文</a><a href="#about">経歴</a><a href="#service">学会活動</a></nav>
+<a id="language" lang="en" hreflang="en" href="index.html">English</a>
+</div></header>
+<main class="wrap" id="main">
+<section class="hero">
+<div class="bio">
+<h1>陶 思捷 <span lang="en">Sijie Tao</span></h1>
+<div class="position"><div>国立情報学研究所　特任研究員</div><div>早稲田大学　研究補助者</div></div>
+<p class="summary">専門は検索エージェントや検索拡張生成（RAG）システムの評価です。最近は、検索結果やAIが生成した回答に特定の集団への偏りがないかを分析したり、システムが示す確信度と実際の正答率のずれを調べたりしています。</p>
+<div class="actions"><a class="cv" href="Sijie_Tao_CV_JA_Web.pdf" download="Sijie_Tao_CV_JA_Web.pdf" type="application/pdf" hreflang="ja" aria-label="日本語 CV (PDF) — ダウンロード"><span lang="ja">日本語 CV</span><small>PDF</small><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg></a><a class="cv" href="Sijie_Tao_CV_EN.pdf" download="Sijie_Tao_CV_EN.pdf" type="application/pdf" hreflang="en" aria-label="English CV (PDF) — ダウンロード"><span lang="en">English CV</span><small>PDF</small><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg></a></div>
+<div class="contact"><a href="mailto:alex.sijietao@gmail.com">alex.sijietao@gmail.com</a></div>
+<div class="links"><a href="https://scholar.google.com/citations?user=2If2oPUAAAAJ">Google Scholar</a> <a href="https://dblp.org/pid/259/7383.html">DBLP</a> <a href="https://orcid.org/0000-0002-6751-5303">ORCID</a> <a href="https://github.com/alex7931">GitHub</a> <a href="https://www.linkedin.com/in/sijie-tao-614721443/">LinkedIn</a></div></div>
+<div class="portrait">
+<img src="sijie-tao.webp" width="2048" height="1366" alt="SIGIR-APで発表する陶思捷" fetchpriority="high">
+</div>
+</section>
+<section id="work" class="block" aria-labelledby="work-heading"><h2 id="work-heading">研究</h2><div class="body"><article class="project"><h3>RAGの回答と確信度</h3><p>誤答に対して高い確信度を示す場合と、正答に対して低い確信度を示す場合の両方に着目し、NTCIR-19でR2C2タスクを運営しました。7か国の8チームから、パッセージ検索に22件、質問応答に25件の実行結果が寄せられました。</p><a class="worklink" href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-OV-R2C2-TaoS.pdf">R2C2 タスク概要論文（PDF）</a></article><article class="project"><h3>検索結果における集団間の公平性</h3><p>公平性の評価指標を変えると、検索システムの順位はどう変わるのでしょうか。NTCIRのFairWeb-1とFairWeb-2の検索結果を用いて、AWRFとGFRによる順位の違いと、各指標がシステム間の性能差をどの程度検出できるかを調べました。</p><a class="worklink" href="https://doi.org/10.1145/3767695.3769504">AWRFとGFRの比較</a></article><article class="project"><h3>検索から回答生成までの公平性の変化</h3><p>NTCIRとTRECの計4データセットを使い、検索結果と14の言語モデルが生成した回答を比較しました。どのデータセットでも生成後に集団間の公平性の平均スコアが低下し、システム間の順位が逆転する場合もありました。</p><a class="worklink" href="https://arxiv.org/abs/2612.01339">SAC 2027 プレプリント</a></article><p class="current">現在は、複数の言語で情報を収集する検索エージェントの評価にも取り組んでいます。</p></div></section>
+<section id="papers" class="block" aria-labelledby="papers-heading"><h2 id="papers-heading">主要論文</h2><div class="body"><div class="filters" hidden role="group" aria-label="発表状況"><button type="button" data-filter="all" aria-controls="list" aria-pressed="true">すべて <span>7</span></button><button type="button" data-filter="accepted" aria-controls="list" aria-pressed="false">採択済み <span>3</span></button><button type="button" data-filter="paper" aria-controls="list" aria-pressed="false">発表済み <span>4</span></button></div><div id="list"><article class="pub" id="paper-tois-rag" data-kind="accepted">
+        <div class="venue" lang="en">ACM Transactions on Information Systems (TOIS)</div>
+        <h3 lang="en">Evaluating the Overconfidence and Underconfidence of RAG Systems: Theory and Practice</h3>
+        <p class="authors" lang="en">Tetsuya Sakai, <strong>Sijie Tao</strong>, Hanpei Fang, Atsuya Ishikawa, Nuo Chen, Ziliang Zhao, Yujia Zhou, Young-In Song</p><p class="status">掲載決定</p></article><article class="pub" id="paper-scitot" data-kind="accepted">
+        <div class="venue" lang="en">49th European Conference on Information Retrieval (ECIR 2027)</div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2611.05829">SciToT: Multimodal Tip-of-the-Tongue Retrieval for Scientific Papers</a></h3>
+        <p class="authors" lang="en">Stan Fris, <strong>Sijie Tao</strong>, Makoto P. Kato, Maarten de Rijke</p><p class="status">採択</p></article><article class="pub" id="paper-sac" data-kind="accepted">
+        <div class="venue" lang="en">ACM SAC 2027</div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2612.01339">Retrieval Fairness vs. Generation Fairness: An Analysis with Fair Ranking Data from NTCIR and TREC</a></h3>
+        <p class="authors" lang="en">Hanpei Fang, <strong>Sijie Tao</strong>, Tetsuya Sakai</p><p class="status">フルペーパー採択。Hanpei Fang と Sijie Tao は本研究に同等に貢献した。</p></article><article class="pub" id="paper-awrf" data-kind="paper">
+        <div class="venue" lang="en">SIGIR-AP 2025, pp. 104–110</div>
+        <h3 lang="en"><a href="https://doi.org/10.1145/3767695.3769504">Measuring Group Fairness in Web Search: AWRF or GFR?</a></h3>
+        <p class="authors" lang="en"><strong>Sijie Tao</strong>, Tetsuya Sakai</p></article><article class="pub" id="paper-recent" data-kind="paper">
+        <div class="venue" lang="en">SIGIR-AP 2025, pp. 85–94</div>
+        <h3 lang="en"><a href="https://doi.org/10.1145/3767695.3769493">Do Large Language Models Favor Recent Content? A Study on Recency Bias in LLM-Based Reranking</a></h3>
+        <p class="authors" lang="en">Hanpei Fang, <strong>Sijie Tao</strong>, Nuo Chen, Kai-Xin Chang, Tetsuya Sakai</p></article><article class="pub" id="paper-llm" data-kind="paper">
+        <div class="venue" lang="en">CIKM 2025, pp. 5186–5190</div>
+        <h3 lang="en"><a href="https://doi.org/10.1145/3746252.3760934">Open-Source LLM-based Relevance Assessment vs. Highly Reliable Manual Relevance Assessment: A Case Study</a></h3>
+        <p class="authors" lang="en">Tetsuya Sakai, Khant Myoe Rain, Rikiya Takehi, <strong>Sijie Tao</strong>, Young-In Song</p></article><article class="pub" id="paper-tois" data-kind="paper">
+        <div class="venue" lang="en">ACM Transactions on Information Systems, 40(4), Article 76, 2022</div>
+        <h3 lang="en"><a href="https://doi.org/10.1145/3494833">Relevance Assessments for Web Search Evaluation: Should We Randomise or Prioritise the Pooled Documents?</a></h3>
+        <p class="authors" lang="en">Tetsuya Sakai, <strong>Sijie Tao</strong>, Zhaohao Zeng</p></article></div></div></section>
+<section id="about" class="block" aria-labelledby="about-heading"><h2 id="about-heading">経歴</h2><div class="body"><h3>職歴</h3><ol class="timeline"><li class="entry"><div class="dates">2026年4月～現在</div>
+            <div><h4>国立情報学研究所　特任研究員</h4><p>情報社会相関研究系 加藤研究室</p></div></li><li class="entry"><div class="dates">2026年4月～現在</div>
+            <div><h4>早稲田大学　研究補助者</h4><p>基幹理工学部 情報理工学科 酒井研究室</p></div></li><li class="entry"><div class="dates">2025年4月～2026年3月</div>
+            <div><h4>早稲田大学　研究助手</h4><p>理工学術院総合研究所</p></div></li><li class="entry"><div class="dates">2022年4月～2025年3月</div>
+            <div><h4>早稲田大学　助手</h4><p>基幹理工学部 情報理工学科</p></div></li></ol><h3 class="ed">学歴</h3><ol class="timeline"><li class="entry"><div class="dates">2020年4月～2026年3月</div>
+            <div><h4>早稲田大学大学院　博士後期課程</h4><p>基幹理工学研究科 情報理工・情報通信専攻<br>研究指導終了による退学<br>博士論文は2029年3月まで課程内扱いで提出可能。</p></div></li><li class="entry"><div class="dates">2018年4月～2020年3月</div>
+            <div><h4>早稲田大学大学院　修士課程修了</h4><p>基幹理工学研究科 情報理工・情報通信専攻</p></div></li><li class="entry"><div class="dates">2014年4月～2018年3月</div>
+            <div><h4>早稲田大学 基幹理工学部 卒業</h4><p>情報理工学科</p></div></li></ol></div></section>
+<section id="service" class="block" aria-labelledby="service-heading"><h2 id="service-heading">学会活動</h2><div class="body"><ul class="service-list"><li class="svc"><span class="year">2026年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-19</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings19/pdf/ntcir/01-NTCIR19-OV-R2C2-TaoS.pdf">R2C2 (RAG Responses: Confident and Correct?)<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ（タスクリーダー）</span></div></li><li class="svc"><span class="year">2025年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-18</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings18/pdf/ntcir/01-NTCIR18-OV-FAIRWEB-TaoS.pdf">FairWeb-2<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ（タスクリーダー）</span></div></li><li class="svc"><span class="year">2023年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-17</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings17/pdf/ntcir/01-NTCIR17-OV-FAIRWEB-TaoS.pdf">FairWeb-1<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ（タスクリーダー）</span></div></li><li class="svc"><span class="year">2022年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-16</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings16/pdf/ntcir/01-NTCIR16-OV-DIALEVAL-TaoS.pdf">Dialogue Evaluation (DialEval-2)<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ</span></div></li><li class="svc"><span class="year">2022年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-16</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings16/pdf/ntcir/01-NTCIR16-OV-WWW-SakaiT.pdf">We Want Web with CENTRE (WWW-4)<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ</span></div></li><li class="svc"><span class="year">2020年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-15</span> <a href="https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings15/pdf/ntcir/01-NTCIR15-OV-WWW-SakaiT.pdf">We Want Web with CENTRE (WWW-3)<span class="sr"> (タスク概要論文, PDF)</span></a></div>
+                <span class="role">タスクオーガナイザ</span></div></li><li class="svc"><span class="year">2026年</span>
+                <div class="activity"><div lang="en"><span class="event">SIGIR-AP</span> 5th Asian-Pacific School on Search and Information Access (ASSIA)</div>
+                <span class="role">チュートリアル運営</span></div></li><li class="svc"><span class="year">2025年</span>
+                <div class="activity"><div lang="en"><span class="event">SIGIR-AP</span> BREV-RAG (Beyond Relevance-based EValuation of RAG Systems)</div>
+                <span class="role">ワークショップ運営</span></div></li><li class="svc"><span class="year">2026年</span>
+                <div class="activity"><div lang="en"><span class="event">NTCIR-19</span> Conference</div>
+                <span class="role">現地運営</span></div></li><li class="svc"><span class="year">2024年</span>
+                <div class="activity"><div lang="en"><span class="event">SIGIR-AP</span> Conference</div>
+                <span class="role">現地運営</span></div></li></ul><div class="members"><h3>所属学会</h3><p>ACM、ACM SIGIR、Tokyo ACM SIGIR Chapter</p></div></div></section>
+<section id="skills" class="block" aria-labelledby="skills-heading"><h2 id="skills-heading">語学力・資格</h2><div class="body"><dl class="skills"><div><dt>中国語</dt><dd>母語</dd><dd class="score"></dd></div><div><dt>英語</dt><dd>ビジネスレベル</dd><dd class="score">TOEIC 875点</dd></div><div><dt>日本語</dt><dd>流暢</dd><dd class="score">日本語能力試験（JLPT）N1 合格　180/180点（満点）</dd></div></dl></div></section>
+<section id="contact" class="block" aria-labelledby="contact-heading"><h2 id="contact-heading">連絡先</h2><div class="body"><a class="mail" href="mailto:alex.sijietao@gmail.com">alex.sijietao@gmail.com</a><p>趣味はサイクリング、自転車のカスタマイズや整備、映画鑑賞、F1観戦です。</p></div></section>
+</main><footer class="wrap"><span>陶 思捷 &nbsp; 東京</span><span>更新日　<time datetime="2026-12-24">2026年12月24日</time></span></footer></body></html>
